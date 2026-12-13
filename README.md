@@ -19,7 +19,5 @@ It’s useful for recording videos where you need to show your inputs, or for te
 <img width="777" height="940" alt="Screenshot 2026-12-13 192557" src="https://github.com/user-attachments/assets/613d91a4-c35e-4325-9706-5bbe8e5fb146" />
 
 
-Gamepad input
- |
- V
+Gamepad input ->
 <img width="741" height="173" alt="Screenshot 2026-12-13 192721" src="https://github.com/user-attachments/assets/a90a95b4-3655-456f-9347-468d4368908d" />
