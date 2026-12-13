@@ -1,4 +1,4 @@
-<img width="830" height="333" alt="Screenshot 2026-12-13 192417" src="https://github.com/user-attachments/assets/96a72c85-4851-435e-ac9b-82c36aa187f5" /># awf_tool_inputVision
+# awf_tool_inputVision
 
 A simple Windows application for displaying keystrokes.
 
