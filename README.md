@@ -1,6 +1,6 @@
 # awf_tool_inputVision
 
-A simple Windows application for displaying keystrokes.
+A simple Windows application for displaying input keys.
 
 I created this with the help of Grok AI for my own personal use.
 It’s straightforward: it shows which keys are being pressed. You can move the window with your mouse, and resize it by dragging the triangles on the right side.
